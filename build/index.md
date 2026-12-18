@@ -1,3 +1,27 @@
+# Minecraft: Java Edition 26.4.1
+
+Today's forecast: No more underground rain! We're releasing Java Edition 26.4.1 to address issues found after the release of Deep Freeze, including crashes, Realms issues, and unwanted underground showers.
+
+Happy (a little bit drier) mining!
+
+## Changes
+
+-   Fixed crashes on certain graphics devices
+-   Worlds over 5GB in size can now be uploaded to Realms
+-   Fixed an issue where resetting a realms world didn’t work correctly
+-   The maximum FOV after applying effects is now limited to 135
+
+## Fixed bugs in 26.4.1
+
+-   [MC-313856](https://bugs.mojang.com/browse/MC-313856) - It rains in caves in worlds updated from previous versions
+-   [MC-313891](https://bugs.mojang.com/browse/MC-313891) - Entities are invisible on some systems
+-   [MC-313903](https://bugs.mojang.com/browse/MC-313903) - Sprinting on soul soil next to a wall while wearing boots enchanted with Soul Speed with a high enough FOV displays the suffocation overlay
+-   [MC-313913](https://bugs.mojang.com/browse/MC-313913) - Hostile mobs no longer spawn naturally in chunks generated in previous versions
+-   [MC-313926](https://bugs.mojang.com/browse/MC-313926) - Random flickering geometry constantly renders on some systems
+-   [MC-314020](https://bugs.mojang.com/browse/MC-314020) - Terrain generated in previous versions appears gray on maps
+
+---
+
 # Minecraft: Java Edition 26.4
 
 Deep Freeze is out now, adding ice caves, frostbites, music, and blocks. Explore ice caves filled with decorative – and dangerous – blocks. Beware the frostbite that throws ice balls. Build with the new packed ice bricks, snow bricks and calcite block sets. The new music disc can be added to the new jukebox playlist. Play today on Minecraft: Java Edition.
